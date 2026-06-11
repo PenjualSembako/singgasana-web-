@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SINGGASANA Mart — Sembako Lengkap & Agen BNI 46 Sentani</title>
+<meta name="description" content="SINGGASANA Mart Sentani: pusat sembako lengkap, harga bersahabat, sekaligus Agen BNI 46. Transfer, tarik tunai, bayar tagihan — semua di satu tempat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#173F2C;
+  --green-deep:#0E2B1E;
+  --green-soft:#E8F0EA;
+  --orange:#F26522;
+  --orange-soft:#FFEDE2;
+  --yellow:#FFC53D;
+  --paper:#FAF8F2;
+  --white:#FFFFFF;
+  --ink:#15211A;
+  --ink-soft:#5C6B61;
+  --line:#E2E0D6;
+  --radius:14px;
+  --font-display:'Anton',sans-serif;
+  --font-body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-body);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ===== eyebrow & headings ===== */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.72rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--orange);
+}
+.eyebrow::before{content:"";width:22px;height:3px;background:var(--orange);border-radius:2px}
+h2{
+  font-family:var(--font-display);
+  font-size:clamp(1.7rem,4.5vw,2.6rem);
+  letter-spacing:.02em;line-height:1.15;
+  text-transform:uppercase;font-weight:400;
+  margin:.35em 0 .4em;
+}
+.section{padding:64px 0}
+.section-sub{color:var(--ink-soft);max-width:560px;font-size:.95rem}
+
+/* ===== topbar ===== */
+.topbar{
+  background:var(--green-deep);color:#CFE3D4;
+  font-size:.74rem;padding:7px 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar strong{color:var(--yellow);font-weight:700}
+
+/* ===== header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:var(--white);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:var(--green);color:var(--yellow);
+  display:grid;place-items:center;
+  font-family:var(--font-display);font-size:1.25rem;
+}
+.brand-name{font-family:var(--font-display);font-size:1.15rem;letter-spacing:.04em;color:var(--green);line-height:1}
+.brand-name small{display:block;font-family:var(--font-body);font-weight:700;font-size:.58rem;letter-spacing:.22em;color:var(--orange)}
+.nav-links{display:flex;gap:26px;font-size:.86rem;font-weight:600}
+.nav-links a{color:var(--ink-soft);transition:color .15s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--green)}
+.nav-cta{
+  background:var(--orange);color:#fff;font-weight:700;font-size:.84rem;
+  padding:10px 18px;border-radius:999px;transition:transform .15s,box-shadow .15s;
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(242,101,34,.35)}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.menu-btn span{display:block;width:22px;height:2px;background:var(--green);margin:5px 0;border-radius:2px;transition:.2s}
+.mobile-menu{display:none;background:var(--white);border-bottom:1px solid var(--line)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:14px 20px;font-weight:600;border-top:1px solid var(--line);color:var(--ink)}
+
+/* ===== hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(255,197,61,.20),transparent 60%),
+    radial-gradient(700px 380px at -10% 110%,rgba(242,101,34,.18),transparent 55%),
+    var(--green);
+  color:#F2F6F0;
+  overflow:hidden;position:relative;
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:40px;
+  align-items:center;padding-top:64px;padding-bottom:72px;
+}
+.hero-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.badge{
+  font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  padding:6px 12px;border-radius:999px;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+}
+.badge.bni{background:var(--orange);border-color:var(--orange)}
+.hero h1{
+  font-family:var(--font-display);font-weight:400;
+  font-size:clamp(2.4rem,7vw,4.3rem);
+  line-height:1.04;letter-spacing:.01em;text-transform:uppercase;
+}
+.hero h1 .hl{color:var(--yellow)}
+.hero p{margin:18px 0 26px;color:#CFE0D3;max-width:480px;font-size:.98rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-weight:700;font-size:.9rem;padding:13px 22px;border-radius:999px;
+  transition:transform .15s,box-shadow .15s;
+}
+.btn-primary{background:var(--yellow);color:var(--green-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,197,61,.35)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* hero "rak" card */
+.hero-card{
+  background:var(--white);color:var(--ink);
+  border-radius:18px;padding:22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.30);
+  transform:rotate(1.5deg);
+}
+.hero-card-head{
+  display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:2px dashed var(--line);padding-bottom:10px;margin-bottom:12px;
+}
+.hero-card-head .t{font-family:var(--font-mono);font-weight:700;font-size:.8rem;letter-spacing:.06em}
+.hero-card-head .d{font-family:var(--font-mono);font-size:.68rem;color:var(--ink-soft)}
+.struk{font-family:var(--font-mono);font-size:.8rem}
+.struk li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dotted var(--line)}
+.struk li span:last-child{font-weight:700}
+.struk .naik{color:#C0392B}.struk .turun{color:#1E8449}
+.hero-card-foot{
+  margin-top:12px;font-size:.72rem;color:var(--ink-soft);
+  font-family:var(--font-mono);text-align:center;
+}
+
+/* ===== ticker (signature) ===== */
+.ticker{
+  background:var(--green-deep);color:var(--yellow);
+  overflow:hidden;border-top:1px solid rgba(255,255,255,.12);
+  border-bottom:4px solid var(--orange);
+}
+.ticker-track{
+  display:flex;gap:48px;white-space:nowrap;
+  padding:11px 0;width:max-content;
+  animation:scroll 32s linear infinite;
+  font-family:var(--font-mono);font-size:.8rem;font-weight:500;
+}
+.ticker-track b{color:#fff;font-weight:700}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .ticker-track{animation:none;flex-wrap:wrap;white-space:normal;width:auto;padding:11px 20px}
+  html{scroll-behavior:auto}
+}
+
+/* ===== promo ===== */
+.promo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.promo{
+  border-radius:var(--radius);overflow:hidden;background:var(--white);
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .15s,box-shadow .15s;
+}
+.promo:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(21,33,26,.10)}
+.promo-banner{
+  height:130px;display:grid;place-items:center;
+  font-family:var(--font-display);font-size:1.6rem;letter-spacing:.03em;
+  text-transform:uppercase;color:#fff;text-align:center;padding:0 16px;line-height:1.1;
+}
+.pb-1{background:linear-gradient(120deg,var(--orange),#D94F12)}
+.pb-2{background:linear-gradient(120deg,#1E5B3C,var(--green))}
+.pb-3{background:linear-gradient(120deg,#C99417,var(--yellow));color:var(--green-deep)}
+.promo-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.promo-tag{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.promo-body h3{font-size:1rem;font-weight:800}
+.promo-body p{font-size:.85rem;color:var(--ink-soft);flex:1}
+.promo-body .periode{font-family:var(--font-mono);font-size:.7rem;color:var(--ink-soft)}
+
+/* ===== kategori (directory) ===== */
+.dir{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.cat{
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 16px;background:var(--paper);
+  display:flex;flex-direction:column;gap:10px;
+  transition:border-color .15s,transform .15s;
+}
+.cat:hover{border-color:var(--green);transform:translateY(-3px)}
+.cat-ico{
+  width:42px;height:42px;border-radius:12px;
+  background:var(--green-soft);display:grid;place-items:center;font-size:1.25rem;
+}
+.cat h3{font-size:.92rem;font-weight:800}
+.cat p{font-size:.78rem;color:var(--ink-soft);line-height:1.45}
+.cat .price-chip{
+  align-self:flex-start;font-family:var(--font-mono);font-size:.68rem;font-weight:700;
+  background:var(--yellow);color:var(--green-deep);
+  padding:3px 9px;border-radius:6px;
+}
+
+/* ===== BNI section ===== */
+.bni{background:var(--green);color:#EAF2EC;position:relative;overflow:hidden}
+.bni::after{
+  content:"AGEN46";position:absolute;right:-30px;bottom:-46px;
+  font-family:var(--font-display);font-size:11rem;color:rgba(255,255,255,.05);
+  letter-spacing:.02em;pointer-events:none;
+}
+.bni .eyebrow{color:var(--yellow)}
+.bni .eyebrow::before{background:var(--yellow)}
+.bni .section-sub{color:#BFD6C5}
+.bni-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;position:relative;z-index:1}
+.bni-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:20px;
+}
+.bni-card h3{font-size:.95rem;font-weight:800;color:#fff;margin-bottom:6px;display:flex;align-items:center;gap:9px}
+.bni-card h3 .dot{width:9px;height:9px;border-radius:50%;background:var(--orange);flex:none}
+.bni-card p{font-size:.83rem;color:#BFD6C5}
+.bni-note{
+  margin-top:24px;font-size:.8rem;color:#BFD6C5;
+  border-left:3px solid var(--orange);padding-left:14px;position:relative;z-index:1;
+}
+
+/* ===== info / lokasi ===== */
+.info-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;margin-top:28px;align-items:start}
+.hours{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+.hours li{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:13px 18px;font-size:.88rem;border-top:1px solid var(--line);
+}
+.hours li:first-child{border-top:0}
+.hours li span:last-child{font-family:var(--font-mono);font-weight:700;font-size:.8rem}
+.hours li.today{background:var(--green-soft)}
+.hours li.today span:first-child::after{
+  content:"HARI INI";font-size:.6rem;font-weight:800;letter-spacing:.1em;
+  background:var(--green);color:#fff;border-radius:5px;padding:2px 7px;margin-left:9px;
+}
+.contact-card{display:flex;flex-direction:column;gap:14px}
+.contact-row{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px 18px;
+}
+.contact-row .ico{
+  width:38px;height:38px;flex:none;border-radius:10px;
+  background:var(--orange-soft);display:grid;place-items:center;font-size:1.1rem;
+}
+.contact-row h3{font-size:.85rem;font-weight:800}
+.contact-row p{font-size:.83rem;color:var(--ink-soft)}
+.contact-row a{color:var(--orange);font-weight:700}
+
+/* ===== footer ===== */
+footer.site{background:var(--green-deep);color:#9FB8A6;padding:48px 0 110px;font-size:.84rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.foot-brand .brand-name{color:#fff}
+.foot-brand p{margin-top:12px;max-width:300px}
+footer h4{color:#fff;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+footer li{margin:8px 0}
+footer a:hover{color:#fff}
+.foot-bottom{
+  margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.74rem;
+}
+
+/* ===== sticky mobile action bar ===== */
+.actionbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  display:none;background:var(--white);
+  border-top:1px solid var(--line);
+  box-shadow:0 -8px 24px rgba(21,33,26,.12);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  gap:10px;
+}
+.actionbar a{
+  flex:1;text-align:center;font-weight:800;font-size:.84rem;
+  padding:12px 0;border-radius:12px;
+}
+.ab-wa{background:#25D366;color:#fff}
+.ab-loc{background:var(--green);color:#fff}
+
+/* ===== reveal animation ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:4px}
+
+/* ===== responsive ===== */
+@media (max-width:900px){
+  .promo-grid,.bni-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:56px}
+  .hero-card{transform:none;max-width:420px}
+  .info-grid,.foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .section{padding:48px 0}
+  .nav-links,.nav .nav-cta{display:none}
+  .menu-btn{display:block}
+  .promo-grid,.bni-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .actionbar{display:flex}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- topbar -->
+<div class="topbar">
+  <div class="wrap">
+    <div>📍 Sentani, Kabupaten Jayapura, Papua</div>
+    <div>Buka setiap hari <strong>07.00 – 22.00 WIT</strong></div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#beranda">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">SINGGASANA<small>MART &amp; AGEN BNI 46</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#promo">Promo</a>
+      <a href="#kategori">Kategori</a>
+      <a href="#bni">Agen BNI 46</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/6282210482184" target="_blank" rel="noopener">Chat WhatsApp</a>
+    <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu seluler">
+    <a href="#promo">Promo</a>
+    <a href="#kategori">Kategori Produk</a>
+    <a href="#bni">Agen BNI 46</a>
+    <a href="#lokasi">Lokasi &amp; Jam Buka</a>
+  </nav>
+</header>
+
+<!-- hero -->
+<section class="hero" id="beranda">
+  <div class="wrap">
+    <div>
+      <div class="hero-badges">
+        <span class="badge">Toko Sembako</span>
+        <span class="badge bni">Agen BNI 46 Resmi</span>
+        <span class="badge">Sentani</span>
+      </div>
+      <h1>Belanja Sembako,<br>Urus Uang,<br><span class="hl">Satu Tempat.</span></h1>
+      <p>SINGGASANA Mart melayani kebutuhan pokok harian dengan harga bersahabat — sekaligus jadi tempat transfer, tarik tunai, dan bayar tagihan lewat layanan Agen BNI 46.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#kategori">Lihat Produk</a>
+        <a class="btn btn-ghost" href="#lokasi">Cek Lokasi &amp; Jam Buka</a>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="Papan harga hari ini">
+      <div class="hero-card-head">
+        <span class="t">PAPAN HARGA</span>
+        <span class="d" id="tanggal">—</span>
+      </div>
+      <ul class="struk" id="strukList">
+        <li><span>Beras Medium 5kg</span><span>Rp 78.000</span></li>
+        <li><span>Minyak Goreng 1L</span><span class="turun">Rp 17.500 ▼</span></li>
+        <li><span>Gula Pasir 1kg</span><span>Rp 18.000</span></li>
+        <li><span>Telur Ayam /rak</span><span class="naik">Rp 62.000 ▲</span></li>
+        <li><span>Mie Instan /dus</span><span>Rp 115.000</span></li>
+      </ul>
+      <div class="hero-card-foot">*Harga dapat berubah sewaktu-waktu — cek kios harga di toko</div>
+    </aside>
+  </div>
+</section>
+
+<!-- ticker harga (signature) -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack">
+    <span>🛒 <b>BERAS MEDIUM 5KG</b> Rp 78.000</span>
+    <span>🛢️ <b>MINYAK GORENG 1L</b> Rp 17.500</span>
+    <span>🍚 <b>GULA PASIR 1KG</b> Rp 18.000</span>
+    <span>🥚 <b>TELUR /RAK</b> Rp 62.000</span>
+    <span>🔥 <b>GAS LPG 3KG</b> Rp 28.000</span>
+    <span>💧 <b>GALON ISI ULANG</b> Rp 10.000</span>
+    <span>🏦 <b>AGEN BNI 46</b> TRANSFER · TARIK TUNAI · SETOR</span>
+  </div>
+</div>
+
+<!-- promo -->
+<section class="section" id="promo">
+  <div class="wrap">
+    <span class="eyebrow">Lagi Hangat</span>
+    <h2>Promo Bulan Ini</h2>
+    <p class="section-sub">Penawaran spesial yang berlaku di toko. Stok terbatas — siapa cepat dia dapat.</p>
+    <div class="promo-grid">
+      <article class="promo reveal">
+        <div class="promo-banner pb-1">Paket Hemat<br>Dapur</div>
+        <div class="promo-body">
+          <span class="promo-tag">Bundling</span>
+          <h3>Beras 5kg + Minyak 1L + Gula 1kg</h3>
+          <p>Tiga kebutuhan pokok dalam satu paket, lebih murah dibanding beli satuan.</p>
+          <span class="periode">1 – 30 Juni 2026</span>
+        </div>
+      </article>
+      <article class="promo reveal">
+        <div class="promo-banner pb-2">Gratis<br>Admin</div>
+        <div class="promo-body">
+          <span class="promo-tag">Agen BNI 46</span>
+          <h3>Bebas biaya admin tarik tunai</h3>
+          <p>Khusus tarik tunai pertama setiap hari Jumat di konter Agen BNI 46 SINGGASANA.</p>
+          <span class="periode">Setiap Jumat, selama Juni</span>
+        </div>
+      </article>
+      <article class="promo reveal">
+        <div class="promo-banner pb-3">Borong<br>Untung</div>
+        <div class="promo-body">
+          <span class="promo-tag">Harga Grosir</span>
+          <h3>Harga khusus pembelian per dus</h3>
+          <p>Mie instan, air mineral, dan minuman kemasan — ambil per dus, harga langsung turun.</p>
+          <span class="periode">Berlaku setiap hari</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- kategori -->
+<section class="section dir" id="kategori">
+  <div class="wrap">
+    <span class="eyebrow">Direktori Toko</span>
+    <h2>Kategori Produk</h2>
+    <p class="section-sub">Semua kebutuhan harian tersedia. Datang langsung atau tanya stok dulu lewat WhatsApp.</p>
+    <div class="cat-grid">
+      <div class="cat reveal">
+        <span class="cat-ico">🍚</span>
+        <h3>Beras &amp; Tepung</h3>
+        <p>Beras medium &amp; premium, tepung terigu, tepung beras.</p>
+        <span class="price-chip">mulai Rp 14rb/kg</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🛢️</span>
+        <h3>Minyak &amp; Gula</h3>
+        <p>Minyak goreng kemasan &amp; curah, gula pasir, garam.</p>
+        <span class="price-chip">mulai Rp 17,5rb</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🥚</span>
+        <h3>Telur &amp; Frozen</h3>
+        <p>Telur per butir/rak, nugget, sosis, bakso beku.</p>
+        <span class="price-chip">mulai Rp 2,5rb</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🍜</span>
+        <h3>Mie &amp; Makanan Instan</h3>
+        <p>Mie instan satuan &amp; dus, sarden, kornet, abon.</p>
+        <span class="price-chip">mulai Rp 3,5rb</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🥤</span>
+        <h3>Minuman</h3>
+        <p>Air mineral, teh kemasan, kopi sachet, susu.</p>
+        <span class="price-chip">mulai Rp 4rb</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🍪</span>
+        <h3>Snack &amp; Jajanan</h3>
+        <p>Biskuit, keripik, permen, jajanan anak sekolah.</p>
+        <span class="price-chip">mulai Rp 1rb</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🔥</span>
+        <h3>Gas LPG &amp; Galon</h3>
+        <p>Tukar tabung LPG 3kg &amp; 12kg, isi ulang galon.</p>
+        <span class="price-chip">LPG 3kg Rp 28rb</span>
+      </div>
+      <div class="cat reveal">
+        <span class="cat-ico">🧼</span>
+        <h3>Kebutuhan Rumah</h3>
+        <p>Sabun, deterjen, pembersih lantai, perlengkapan mandi.</p>
+        <span class="price-chip">mulai Rp 1rb</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BNI 46 -->
+<section class="section bni" id="bni">
+  <div class="wrap">
+    <span class="eyebrow">Layanan Keuangan</span>
+    <h2>Agen BNI 46</h2>
+    <p class="section-sub">Nggak perlu jauh-jauh ke bank atau antre di ATM. Urusan keuangan harian bisa diselesaikan langsung di konter SINGGASANA.</p>
+    <div class="bni-grid">
+      <div class="bni-card reveal">
+        <h3><span class="dot"></span>Tarik &amp; Setor Tunai</h3>
+        <p>Tarik tunai dan setor ke rekening BNI tanpa kartu ATM, cukup bawa HP.</p>
+      </div>
+      <div class="bni-card reveal">
+        <h3><span class="dot"></span>Transfer Antar Bank</h3>
+        <p>Kirim uang ke BNI maupun bank lain, langsung jadi saat itu juga.</p>
+      </div>
+      <div class="bni-card reveal">
+        <h3><span class="dot"></span>Bayar Tagihan</h3>
+        <p>Listrik PLN, token, PDAM, BPJS Kesehatan — semua bisa dibayar di sini.</p>
+      </div>
+      <div class="bni-card reveal">
+        <h3><span class="dot"></span>Top Up Pulsa &amp; E-Wallet</h3>
+        <p>Isi pulsa semua operator, paket data, DANA, GoPay, OVO, ShopeePay.</p>
+      </div>
+      <div class="bni-card reveal">
+        <h3><span class="dot"></span>Pembukaan Rekening</h3>
+        <p>Buka rekening tabungan BNI Pandai langsung di konter, prosesnya cepat.</p>
+      </div>
+      <div class="bni-card reveal">
+        <h3><span class="dot"></span>Tiket &amp; Lainnya</h3>
+        <p>Layanan tambahan lain — tanyakan langsung ke kasir konter Agen 46.</p>
+      </div>
+    </div>
+    <p class="bni-note">Bawa KTP untuk transaksi tertentu. Biaya layanan mengikuti ketentuan resmi Agen46 BNI.</p>
+  </div>
+</section>
+
+<!-- lokasi & jam -->
+<section class="section" id="lokasi">
+  <div class="wrap">
+    <span class="eyebrow">Kunjungi Kami</span>
+    <h2>Lokasi &amp; Jam Buka</h2>
+    <div class="info-grid">
+      <ul class="hours" id="hoursList">
+        <li data-day="1"><span>Senin</span><span>07.00 – 22.00</span></li>
+        <li data-day="2"><span>Selasa</span><span>07.00 – 22.00</span></li>
+        <li data-day="3"><span>Rabu</span><span>07.00 – 22.00</span></li>
+        <li data-day="4"><span>Kamis</span><span>07.00 – 22.00</span></li>
+        <li data-day="5"><span>Jumat</span><span>07.00 – 22.00</span></li>
+        <li data-day="6"><span>Sabtu</span><span>07.00 – 22.00</span></li>
+        <li data-day="0"><span>Minggu</span><span>08.00 – 21.00</span></li>
+      </ul>
+      <div class="contact-card">
+        <div class="contact-row">
+          <span class="ico">📍</span>
+          <div>
+            <h3>Alamat</h3>
+            <p>Jl. Raya Sentani (ganti dengan alamat lengkap),<br>Sentani, Kab. Jayapura, Papua</p>
+            <p><a href="https://maps.google.com/?q=Sentani+Jayapura" target="_blank" rel="noopener">Buka di Google Maps →</a></p>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="ico">💬</span>
+          <div>
+            <h3>WhatsApp</h3>
+            <p>Tanya stok, harga, atau pesan antar.</p>
+            <p><a href="https://wa.me/6282210482184" target="_blank" rel="noopener">+62 822-1048-2184 →</a></p>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="ico">🏦</span>
+          <div>
+            <h3>Konter Agen BNI 46</h3>
+            <p>Buka mengikuti jam toko. Transaksi besar disarankan sebelum pukul 20.00 WIT.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name" style="font-size:1.3rem">SINGGASANA</span>
+        <p>Toko sembako dan Agen BNI 46 di Sentani. Melayani kebutuhan pokok dan transaksi keuangan harian masyarakat sekitar.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#promo">Promo</a></li>
+          <li><a href="#kategori">Kategori Produk</a></li>
+          <li><a href="#bni">Agen BNI 46</a></li>
+          <li><a href="#lokasi">Lokasi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="https://wa.me/6282210482184" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li>Sentani, Kab. Jayapura</li>
+          <li>07.00 – 22.00 WIT</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SINGGASANA Mart. Semua hak dilindungi.</span>
+      <span>Ekosistem SINGGASANA: Kasir · Mart · Web</span>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky mobile action bar -->
+<div class="actionbar">
+  <a class="ab-wa" href="https://wa.me/6282210482184" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="ab-loc" href="#lokasi">📍 Lokasi</a>
+</div>
+
+<script>
+// mobile menu
+function toggleMenu(btn){
+  const m=document.getElementById('mobileMenu');
+  const open=m.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open);
+}
+document.querySelectorAll('#mobileMenu a').forEach(a=>{
+  a.addEventListener('click',()=>{
+    document.getElementById('mobileMenu').classList.remove('open');
+    document.querySelector('.menu-btn').setAttribute('aria-expanded','false');
+  });
+});
+
+// tanggal papan harga
+const hari=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const now=new Date();
+document.getElementById('tanggal').textContent=
+  hari[now.getDay()]+', '+now.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
+
+// highlight hari ini di jam buka
+const today=document.querySelector('#hoursList li[data-day="'+now.getDay()+'"]');
+if(today) today.classList.add('today');
+
+// duplikasi konten ticker biar loop mulus
+const track=document.getElementById('tickerTrack');
+
+// === HARGA DINAMIS ===
+// Kalau dibuka lewat server (http://IP:3500), harga diambil dari harga.json.
+// Kalau dibuka langsung sebagai file, pakai harga bawaan di atas.
+function rupiah(n){return 'Rp '+Number(n).toLocaleString('id-ID');}
+function renderHarga(data){
+  // papan harga (struk)
+  const ul=document.getElementById('strukList');
+  ul.innerHTML=data.papan.map(p=>{
+    let cls='', arrow='';
+    if(p.tren==='naik'){cls='naik';arrow=' ▲';}
+    if(p.tren==='turun'){cls='turun';arrow=' ▼';}
+    return `<li><span>${p.nama}</span><span class="${cls}">${rupiah(p.harga)}${arrow}</span></li>`;
+  }).join('');
+  // ticker
+  track.innerHTML=data.ticker.map(t=>
+    `<span>${t.emoji||'🛒'} <b>${t.nama.toUpperCase()}</b> ${t.harga?rupiah(t.harga):t.teks||''}</span>`
+  ).join('');
+  track.innerHTML+=track.innerHTML;
+}
+fetch('harga.json?t='+Date.now()).then(r=>{
+  if(!r.ok) throw 0;
+  return r.json();
+}).then(renderHarga).catch(()=>{
+  // fallback: tetap pakai harga statis bawaan
+  track.innerHTML+=track.innerHTML;
+});
+
+// reveal on scroll
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

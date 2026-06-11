@@ -1,0 +1,18 @@
+{
+  "papan": [
+    { "nama": "Beras Medium 5kg",  "harga": 78000,  "tren": "" },
+    { "nama": "Minyak Goreng 1L",  "harga": 17500,  "tren": "turun" },
+    { "nama": "Gula Pasir 1kg",    "harga": 18000,  "tren": "" },
+    { "nama": "Telur Ayam /rak",   "harga": 62000,  "tren": "naik" },
+    { "nama": "Mie Instan /dus",   "harga": 115000, "tren": "" }
+  ],
+  "ticker": [
+    { "emoji": "🛒", "nama": "Beras Medium 5kg", "harga": 78000 },
+    { "emoji": "🛢️", "nama": "Minyak Goreng 1L", "harga": 17500 },
+    { "emoji": "🍚", "nama": "Gula Pasir 1kg",   "harga": 18000 },
+    { "emoji": "🥚", "nama": "Telur /rak",        "harga": 62000 },
+    { "emoji": "🔥", "nama": "Gas LPG 3kg",       "harga": 28000 },
+    { "emoji": "💧", "nama": "Galon Isi Ulang",   "harga": 10000 },
+    { "emoji": "🏦", "nama": "Agen BNI 46", "teks": "TRANSFER · TARIK TUNAI · SETOR" }
+  ]
+}
